@@ -1,0 +1,73 @@
+[
+    {
+
+        "id": 1,
+        "name": "Ariel",
+        "movie": "The Little Mermaid",
+        "country": "Ocean",
+        "person_photo": "images//ariel.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Belle",
+        "movie": "Beauty and the Beast",
+        "country": "France",
+        "person_photo": "images//belle.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Cinderella",
+        "movie": "Cinderella",
+        "country": "France",
+        "person_photo": "images//cinderella.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Elsa",
+        "movie": "Frozen",
+        "country": "Norway",
+        "person_photo": "images//elsa.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Mulan",
+        "movie": "Mulan",
+        "country": "China",
+        "person_photo": "images//mulan.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Rapunzel",
+        "movie": "Tangled",
+        "country": "Germany",
+        "person_photo": "images//rapunzel.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Snow White",
+        "movie": "Snow White and the Seven Dwarfs",
+        "country": "Germany",
+        "person_photo": "images//snowwhite.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Moana",
+        "movie": "Moana",
+        "country": "Motunui",
+        "person_photo": "images//moana.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Aurora",
+        "movie": "Sleeping Beauty",
+        "country": "France",
+        "person_photo": "images//sleepingbeauty.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Merida",
+        "movie": "Brave",
+        "country": "Scotland",
+        "person_photo": "images//merida.jpg"
+    }
+]
